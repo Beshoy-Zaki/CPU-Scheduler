@@ -16,11 +16,8 @@ A unified desktop application for simulating and visualizing CPU scheduling algo
 - **Statistics:** Automatic calculations for Average Waiting Time and Average Turnaround Time.
 
 ## Screenshots
+<img width="1365" height="673" alt="Screenshot 2026-05-05 132113" src="https://github.com/user-attachments/assets/6bf8bcba-f2fa-4bbf-86b7-8eca725e3214" />
 
-> _You can add screenshots here:_
->
-> ![Screenshot 1](assets/screenshot1.png)
-> ![Screenshot 2](assets/screenshot2.png)
 
 ## Getting Started
 
